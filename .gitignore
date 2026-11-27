@@ -20,3 +20,7 @@ src/*.egg-info/
 # Python test/cache files
 .coverage
 htmlcov/
+results_nodeauth/
+results/alerts.*
+*.egg-info/
+.pytest_cache/

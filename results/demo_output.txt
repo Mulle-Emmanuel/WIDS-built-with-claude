@@ -1,0 +1,31 @@
+*** REPLAY of AWID3-CSV rows from /home/mulle/Downloads/archive/CSV/1.Deauth (Deauth_2[0-3].csv): recorded traffic, NOT live monitoring ***
+[91m[ALERT][0m 2020-12-18T15:50:06Z  MALICIOUS  conf=0.983  likely deauthentication flood
+        frames/s=1843  deauth/s=215  targets=2  src=anon-674285a692 (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:07Z  MALICIOUS  conf=0.997  likely deauthentication flood
+        frames/s=1840  deauth/s=263  targets=2  src=anon-674285a692 (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:08Z  MALICIOUS  conf=0.999  likely deauthentication flood
+        frames/s=3238  deauth/s=236  targets=2  src=anon-674285a692 (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:09Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=1877  deauth/s=289  targets=2  src=anon-674285a692 (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:10Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=2106  deauth/s=297  targets=2  src=anon-674285a692 (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:11Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=2696  deauth/s=200  targets=2  src=anon-f3f665b5ff (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:12Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=2938  deauth/s=245  targets=2  src=anon-f3f665b5ff (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:13Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=2214  deauth/s=202  targets=2  src=anon-f3f665b5ff (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:14Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=2051  deauth/s=169  targets=3  src=anon-f3f665b5ff (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:15Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=2965  deauth/s=254  targets=3  src=anon-f3f665b5ff (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:16Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=2275  deauth/s=230  targets=3  src=anon-f3f665b5ff (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:17Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=1645  deauth/s=228  targets=2  src=anon-f3f665b5ff (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:18Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=1585  deauth/s=253  targets=2  src=anon-59927e5993 (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:19Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=1434  deauth/s=239  targets=2  src=anon-f3f665b5ff (source MAC may be spoofed)  [REPLAY-CSV]
+[91m[ALERT][0m 2020-12-18T15:50:20Z  MALICIOUS  conf=1.000  likely deauthentication flood
+        frames/s=1536  deauth/s=231  targets=2  src=anon-f3f665b5ff (source MAC may be spoofed)  [REPLAY-CSV]

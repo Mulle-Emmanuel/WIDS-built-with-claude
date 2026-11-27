@@ -3,8 +3,9 @@
 Detects deauthentication-flood activity in 802.11 traffic. An LSTM reads a 10-second sequence of
 1-second traffic windows and outputs P(malicious). Train once, save, then load for replay or live use.
 
-**Status:** code and tests complete on synthetic traffic only. No real dataset has been processed yet,
-so **no performance results exist**. `results/` is empty until you run the steps below.
+**Status:** trained and evaluated on the AWID3-CSV Deauth capture (Chatzoglou et al., 2021). Results are in
+`results/*.json` and on the poster. Live monitor-mode detection was not evaluated: the demonstrated path is replay of
+recorded data (`wids replay-csv`, `wids replay`). Data source: AWID3-CSV from the Kaggle copy suumia/awid3-dataset, whose row counts match the official AWID3 README. The official request to the University of the Aegean was submitted and is pending.
 
 ## Setup (Fedora)
 ```bash
